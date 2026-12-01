@@ -9,7 +9,7 @@ from three_r_package.scripts.three_r_package_script import three_r_package_cli
 @pytest.mark.parametrize(
     "passed, total, expected",
     [
-        ("965", "1000", "97.50%"),
+        ("965", "1000", "96.50%"),
         ("80", "100", "80.00%"),
         ("1", "3", "33.33%"),
     ],
